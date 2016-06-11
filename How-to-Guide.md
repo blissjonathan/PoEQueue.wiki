@@ -36,6 +36,31 @@ Sorts all active groups by any term specified in the box that is contained withi
 Sorts all active groups by the league specified. Challenge Standard and Challenge Hardcore represent the current challenge leagues active within Path Of Exile.  
 
 ***
-3. Create New Group Window  
+# 3. Create New Group Window  
 ![](https://i.imgur.com/5DzS1xG.png)  
-1. Description Box: Custom description for the group. 
+1. Description Box: Custom description for the group.  
+2. Type Box: Select what type of content the group is doing.  
+3. League Box: Select which league the group is playing in.  
+4. Member Count: Select how many members are already in your group in-game. Minimum is 1 (leader) maximum is 6.  
+5. Create Button: Creates the group and opens the group window as leader.  
+
+***
+# 4. Group Window:  
+![](https://i.imgur.com/TMMcWf5.png)  
+
+**General Controls:**  
+![](https://i.imgur.com/4UEgm1V.png)  
+1. Time Passed: Time in seconds you have been in the group.  
+2. Group ID: Unique ID for the group.  
+3. Group Information: All available information about the group.  
+4. Group Refresh Button: Updates the member count, members inside the group and description for the group.  
+5. PM Leader Button: Opens window with copy message that can be pasted in-game to automatically message the leader of the group.  
+
+**Leader Controls:**  
+Only the creator of the group can access these controls.  
+![](https://i.imgur.com/SuDlNa6.png)  
+1. Update Button: Updates the the group description/title with whatever is inside the text field.  
+2. Description Box: Editable box used for the description/title of the group.  
+3. Members List: A list of members, excluding the leader, that are currently in the group. The leader can right click members in the list for a copy-able invite message for the member selected.  
+4. Remove Member Button: Removes the selected member from the group. This is strictly for members in the group that are using PoEQueue. The member removed is then told that they have been removed from the group.  
+5. Add Member Button: Increments the member count by 1. This is used for members that have joined your group in-game and to update the status of your in-game group.  
