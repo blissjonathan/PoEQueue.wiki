@@ -64,3 +64,8 @@ Only the creator of the group can access these controls.
 3. Members List: A list of members, excluding the leader, that are currently in the group. The leader can right click members in the list for a copy-able invite message for the member selected.  
 4. Remove Member Button: Removes the selected member from the group. This is strictly for members in the group that are using PoEQueue. The member removed is then told that they have been removed from the group.  
 5. Add Member Button: Increments the member count by 1. This is used for members that have joined your group in-game and to update the status of your in-game group.  
+
+***
+# 5. Settings Window  
+![](https://i.imgur.com/fg5rBOf.png)  
+Used to save and store username. Must be input before creating or joining groups. Your username cannot be changed while inside of a group.
